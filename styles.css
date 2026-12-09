@@ -85,10 +85,15 @@ button {
   padding: 0 8%;
   padding-left: 6%;
   background: var(--white);
+  border-bottom: 1px solid rgb(231 226 218 / 65%);
 }
 
 main {
   padding-top: 119px;
+}
+
+section[id] {
+  scroll-margin-top: 119px;
 }
 
 .wordmark {
@@ -922,6 +927,10 @@ main {
     padding-top: 107px;
   }
 
+  section[id] {
+    scroll-margin-top: 107px;
+  }
+
   .hero {
     min-height: 590px;
   }
@@ -971,6 +980,10 @@ main {
 
   main {
     padding-top: 98px;
+  }
+
+  section[id] {
+    scroll-margin-top: 98px;
   }
 
   .menu-toggle {
