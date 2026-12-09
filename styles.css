@@ -51,6 +51,11 @@ button {
 }
 
 .announcement {
+  position: fixed;
+  z-index: 11;
+  top: 0;
+  right: 0;
+  left: 0;
   display: flex;
   min-height: 31px;
   align-items: center;
@@ -67,15 +72,23 @@ button {
 }
 
 .site-header {
-  position: relative;
-  z-index: 3;
+  position: fixed;
+  z-index: 10;
+  top: 31px;
+  right: 0;
+  left: 0;
   display: grid;
+  width: 100%;
   min-height: 88px;
   grid-template-columns: 1fr auto 1fr;
   align-items: center;
   padding: 0 8%;
   padding-left: 6%;
   background: var(--white);
+}
+
+main {
+  padding-top: 119px;
 }
 
 .wordmark {
@@ -900,8 +913,13 @@ button {
 
 @media (max-width: 800px) {
   .site-header {
+    top: 31px;
     min-height: 76px;
     padding: 0 6%;
+  }
+
+  main {
+    padding-top: 107px;
   }
 
   .hero {
@@ -946,8 +964,13 @@ button {
   }
 
   .site-header {
+    top: 29px;
     min-height: 69px;
     grid-template-columns: 1fr auto 1fr;
+  }
+
+  main {
+    padding-top: 98px;
   }
 
   .menu-toggle {

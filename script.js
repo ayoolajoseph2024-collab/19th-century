@@ -264,21 +264,23 @@ cartItems.addEventListener("click", (event) => {
   const button = event.target.closest("[data-action]");
   if (!button) return;
 
-  const item = cart.find((cartItem) => {
+  const itemIndex = cart.findIndex((cartItem) => {
     return (
       cartItem.product.id === Number(button.dataset.productId) &&
       cartItem.size === button.dataset.size &&
       cartItem.color === button.dataset.color
     );
   });
-  if (!item) return;
+  if (itemIndex === -1) return;
+
+  const item = cart[itemIndex];
 
   if (button.dataset.action === "increase") {
     item.quantity += 1;
   } else if (button.dataset.action === "decrease") {
     item.quantity -= 1;
     if (item.quantity === 0) {
-      cart = cart.filter((cartItem) => cartItem.product.id !== item.product.id);
+      cart.splice(itemIndex, 1);
     }
   }
 
