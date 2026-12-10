@@ -87,6 +87,29 @@ const products = [
     image: "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=900&q=80",
     alt: "A refined dress with a romantic, vintage-inspired shape",
   },
+
+  {
+    id: 9,
+    name: "The Heritage Coat",
+    category: "Clothing",
+    price: 256,
+    tag: "",
+    sizes: ["XS", "S", "M", "L", "XL"],
+    colors: ["Wine", "Black"],
+    image: "https://images.unsplash.com/photo-1684836341569-586c9fbe1e54?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    alt: "A timeless coat with a classic silhouette",
+  },
+  {
+    id: 10,
+    name: "The Willow Bag",
+    category: "Accessories",
+    price: 128,
+    tag: "",
+    sizes: ["One size"],
+    colors: ["Chestnut", "Black"],
+    image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    alt: "A stylish cross-body bag with a modern design",
+  }
 ];
 
 const productGrid = document.querySelector(".product-grid");
