@@ -109,7 +109,30 @@ const products = [
     colors: ["Chestnut", "Black"],
     image: "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
     alt: "A stylish cross-body bag with a modern design",
+  },
+  {
+  id: 11,
+    name: "The Serenity Dress",
+    category: "Dresses",
+    price: 178,
+    tag: "Limited edition",
+    sizes: ["XS", "S", "M", "L", "XL"],
+    colors: ["Ivory", "Rose"],
+    image: "https://images.unsplash.com/photo-1788526163750-0adf5d80325d?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    alt: "A flowing dress with a serene and elegant design",
+  },
+  {
+    id: 12,
+    category: "Clothing",
+    name: "The Horizon Blouse",
+    price: 128,
+    tag: "limited edition",
+    sizes: ["XS", "S", "M", "L", "XL"],
+    colors: ["Ivory", "Wine"],
+    image: "https://images.unsplash.com/photo-1664645478365-3af95550f2cf?w=600&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=NHwxMjA3fDA%3D",
+    alt: "A relaxed knit cardigan in a warm neutral shade",
   }
+
 ];
 
 const productGrid = document.querySelector(".product-grid");
@@ -364,3 +387,11 @@ document.querySelector(".newsletter-form").addEventListener("submit", (event) =>
 
 renderProducts();
 renderCart();
+
+const accountTrigger = document.querySelector(".account-trigger");
+const savedSession = JSON.parse(localStorage.getItem("19th-century-session") || "null");
+if (accountTrigger && savedSession) {
+  accountTrigger.textContent = "Account";
+  accountTrigger.href = "login.html";
+  accountTrigger.setAttribute("aria-label", `Signed in as ${savedSession.name}`);
+}

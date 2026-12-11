@@ -3,8 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta
-      name="description"
+    <meta name="description"
       content="19th Century — considered clothing for the modern romantic."
     />
     <title>19th Century — Wear a little history</title>
@@ -14,7 +13,6 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="styles.css" />
-    <script src="script.js" defer></script>
   </head>
   <body>
     <div class="announcement">
@@ -34,14 +32,17 @@
         <a href="#story">Our story</a>
         <a href="#newsletter">Journal</a>
       </nav>
-      <button class="cart-trigger icon-button" aria-label="Open shopping bag">
-        <svg viewBox="0 0 24 24" aria-hidden="true">
-          <path d="M5 8h14l1 13H4L5 8Z" />
-          <path d="M9 9V6a3 3 0 0 1 6 0v3" />
-        </svg>
-        <span class="cart-label">Bag</span>
-        <span class="cart-count" aria-live="polite">0</span>
-      </button>
+      <div class="header-actions">
+        <a class="account-trigger" href="login.html">Sign in</a>
+        <button class="cart-trigger icon-button" aria-label="Open shopping bag">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M5 8h14l1 13H4L5 8Z" />
+            <path d="M9 9V6a3 3 0 0 1 6 0v3" />
+          </svg>
+          <span class="cart-label">Bag</span>
+          <span class="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
     </header>
 
     <main>
@@ -81,10 +82,10 @@
           <a class="text-link desktop-shop-link" href="#collection">Discover your next favourite <span>/</span></a>
         </div>
         <div class="filter-list" role="group" aria-label="Filter products">
-          <button class="filter-button is-active" data-category="All" aria-pressed="true">All pieces</button>
-          <button class="filter-button" data-category="Dresses" aria-pressed="false">Dresses</button>
-          <button class="filter-button" data-category="Clothing" aria-pressed="false">Clothing</button>
-          <button class="filter-button" data-category="Accessories" aria-pressed="false">Accessories</button>
+          <input class="filter-button is-active" data-category="All" aria-pressed="true" type="button" value="All pieces" />
+          <input class="filter-button" data-category="Dresses" aria-pressed="false" type="button" value="Dresses" />
+          <input class="filter-button" data-category="Clothing" aria-pressed="false" type="button" value="Clothing" />
+          <input class="filter-button" data-category="Accessories" aria-pressed="false" type="button" value="Accessories" />
         </div>
         <div class="product-grid" aria-live="polite"></div>
       </section>

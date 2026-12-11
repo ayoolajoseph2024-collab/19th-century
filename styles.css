@@ -145,6 +145,23 @@ section[id] {
   justify-self: end;
 }
 
+.header-actions {
+  display: flex;
+  align-items: center;
+  justify-self: end;
+  gap: 22px;
+}
+
+.account-trigger {
+  color: #534d47;
+  font-size: 12px;
+  transition: color 160ms ease;
+}
+
+.account-trigger:hover {
+  color: var(--wine);
+}
+
 .icon-button {
   display: inline-flex;
   align-items: center;
@@ -1032,6 +1049,14 @@ section[id] {
 
   .cart-label {
     display: none;
+  }
+
+  .header-actions {
+    gap: 8px;
+  }
+
+  .account-trigger {
+    font-size: 10px;
   }
 
   .hero {
