@@ -4,18 +4,15 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="theme-color" content="#f6f5f1">
-    <title>Your bag — Fieldwork</title>
+    <title>Your bag — 19th Century</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
-    <script src="app.js" defer></script>
-    <script src="products.js" defer></script>
-    <script src="cart.js" defer></script>
 </head>
 <body class="cart-page">
     <header class="site-header">
-        <a class="brand" href="index.html" aria-label="Fieldwork home"><span class="brand-mark">f.</span> fieldwork</a>
+        <a class="brand" href="index.html" aria-label="19th Century home"><span class="brand-mark">19th</span> Century</a>
         <div class="header-actions">
             <a class="continue-link" href="index.html">Continue shopping <span aria-hidden="true">↗</span></a>
             <a class="cart-link current-cart" href="cart.html" aria-label="Shopping cart">
@@ -32,7 +29,7 @@
                 <div class="cart-column-head"><span>Product</span><span>Quantity</span><span>Total</span></div>
                 <div id="cart-items-list"></div>
                 <div class="empty-cart hidden" id="empty-cart">
-                    <span class="empty-cart-icon">f.</span>
+                    <span class="empty-cart-icon">19th</span>
                     <h2>Your bag is taking a breather.</h2>
                     <p>Find something lovely to bring home.</p>
                     <a class="button button-dark" href="index.html">Explore the collection <span aria-hidden="true">→</span></a>
@@ -49,11 +46,14 @@
             </aside>
         </div>
     </main>
-    <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">f.</span> fieldwork</a><p>Thoughtful finds for everyday life.</p><span>© 2025 Fieldwork Supply</span></footer>
+    <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">19th</span> Century</a><p>Thoughtful finds for everyday life.</p><span>© 2025 19th Century</span></footer>
     <dialog class="checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
         <button class="dialog-close" type="button" data-close-checkout aria-label="Close order confirmation">×</button>
         <div id="checkout-content"></div>
     </dialog>
     <div class="toast" data-notice role="status" aria-live="polite"></div>
+    <script src="app.js" defer></script>
+    <script src="products.js" defer></script>
+    <script src="cart.js" defer></script>
 </body>
 </html>

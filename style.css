@@ -59,8 +59,8 @@ img { display: block; max-width: 100%; }
     letter-spacing: -.08em;
 }
 .brand-mark {
-    width: 29px;
-    height: 29px;
+    width: 40px;
+    height: 40px;
     display: inline-grid;
     place-items: center;
     border-radius: 50%;
