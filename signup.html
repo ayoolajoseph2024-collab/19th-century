@@ -1,49 +1,45 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="Create your 19th Century account." />
-    <title>Create account — 19th Century</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet" />
-    <link rel="stylesheet" href="styles.css" />
-    <link rel="stylesheet" href="auth.css" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f5f1">
+    <title>Create an account — Fieldwork</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
     <script src="auth.js" defer></script>
-  </head>
-  <body class="auth-page">
-    <header class="auth-header">
-      <a class="wordmark" href="index.html" aria-label="19th Century home">
-        <span>19<sup>th</sup></span>
-        <span class="wordmark-century">CENTURY</span>
-      </a>
-      <a class="auth-close" href="index.html" aria-label="Return to the shop">×</a>
-    </header>
-
-    <main class="auth-main">
-      <section class="auth-card" aria-labelledby="signup-title">
-        <p class="eyebrow">Join the atelier</p>
-        <h1 id="signup-title">Create account</h1>
-        <form class="auth-form" id="signup-form">
-          <label for="signup-name">Full name</label>
-          <input id="signup-name" name="name" type="text" autocomplete="name" required />
-          <label for="signup-email">Email address</label>
-          <input id="signup-email" name="email" type="email" autocomplete="email" required />
-          <label for="signup-password">Password</label>
-          <div class="password-field">
-            <input id="signup-password" name="password" type="password" autocomplete="new-password" minlength="6" required />
-            <button type="button" class="password-toggle" aria-label="Show password">Show</button>
-          </div>
-          <label class="terms-option">
-            <input type="checkbox" name="terms" required />
-            <span>I agree to the <a href="#">terms</a> and <a href="#">privacy policy</a>.</span>
-          </label>
-          <button class="auth-submit" type="submit">Create account</button>
-          <p class="auth-message" aria-live="polite"></p>
-        </form>
-        <p class="auth-switch">Already have an account? <a href="login.html">Sign in</a></p>
-      </section>
+</head>
+<body class="auth-page">
+    <header class="auth-header"><a class="brand" href="login.html"><span class="brand-mark">f.</span> fieldwork</a><a class="back-link" href="login.html">Already have an account? <strong>Log in</strong></a></header>
+    <main class="auth-layout">
+        <section class="auth-intro">
+            <p class="eyebrow">A good place to start</p>
+            <h1>Make room for<br><em>good things.</em></h1>
+            <p>Create an account and find the everyday pieces you'll keep coming back to.</p>
+            <div class="auth-decoration"><span>FIELDWORK SUPPLY</span><span>EST. FOR EVERYDAY</span></div>
+        </section>
+        <section class="auth-card">
+            <p class="eyebrow">Your account</p>
+            <h2>Create account</h2>
+            <p class="form-intro">A few details and you're all set.</p>
+            <form id="signup-form" novalidate>
+                <label class="field-label" for="full-name">Full name</label>
+                <input class="form-input" id="full-name" name="fullName" type="text" autocomplete="name" placeholder="e.g. Alex Morgan" required>
+                <label class="field-label" for="signup-email">Email address</label>
+                <input class="form-input" id="signup-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" required>
+                <label class="field-label" for="signup-password">Password</label>
+                <div class="password-field"><input class="form-input" id="signup-password" name="password" type="password" autocomplete="new-password" minlength="6" placeholder="At least 6 characters" required><button class="password-toggle" type="button" data-toggle-password="signup-password" aria-label="Show password">Show</button></div>
+                <label class="field-label" for="confirm-password">Confirm password</label>
+                <div class="password-field"><input class="form-input" id="confirm-password" name="confirmPassword" type="password" autocomplete="new-password" placeholder="Enter your password again" required><button class="password-toggle" type="button" data-toggle-password="confirm-password" aria-label="Show password">Show</button></div>
+                <p class="form-message" id="signup-message" role="alert" aria-live="polite"></p>
+                <button class="button button-dark form-submit" type="submit">Create account <span aria-hidden="true">→</span></button>
+            </form>
+            <p class="form-switch">Already a member? <a href="login.html">Log in</a></p>
+        </section>
     </main>
-  </body>
+    <footer class="auth-footer"><span>© 2025 Fieldwork Supply</span><span>Thoughtful finds for everyday life.</span></footer>
+</body>
 </html>

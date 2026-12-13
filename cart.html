@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#f6f5f1">
+    <title>Your bag — Fieldwork</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="app.js" defer></script>
+    <script src="products.js" defer></script>
+    <script src="cart.js" defer></script>
+</head>
+<body class="cart-page">
+    <header class="site-header">
+        <a class="brand" href="index.html" aria-label="Fieldwork home"><span class="brand-mark">f.</span> fieldwork</a>
+        <div class="header-actions">
+            <a class="continue-link" href="index.html">Continue shopping <span aria-hidden="true">↗</span></a>
+            <a class="cart-link current-cart" href="cart.html" aria-label="Shopping cart">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h2l2.2 12.1a2 2 0 0 0 2 1.6h8.9a2 2 0 0 0 2-1.6L22 8H6"/><circle cx="10" cy="21" r="1"/><circle cx="18" cy="21" r="1"/></svg>
+                <span>Bag</span><span class="cart-badge" data-cart-count>0</span>
+            </a>
+            <button class="text-button" type="button" data-logout>Log out</button>
+        </div>
+    </header>
+    <main class="cart-main">
+        <div class="cart-heading"><div><p class="eyebrow">Your selection</p><h1>Your bag<span class="cart-heading-count" id="cart-heading-count"></span></h1></div><a class="back-link" href="index.html">← Back to the collection</a></div>
+        <div class="cart-layout">
+            <section class="cart-items" aria-label="Items in your shopping bag">
+                <div class="cart-column-head"><span>Product</span><span>Quantity</span><span>Total</span></div>
+                <div id="cart-items-list"></div>
+                <div class="empty-cart hidden" id="empty-cart">
+                    <span class="empty-cart-icon">f.</span>
+                    <h2>Your bag is taking a breather.</h2>
+                    <p>Find something lovely to bring home.</p>
+                    <a class="button button-dark" href="index.html">Explore the collection <span aria-hidden="true">→</span></a>
+                </div>
+            </section>
+            <aside class="order-summary" aria-label="Order summary">
+                <p class="eyebrow">The details</p><h2>Order summary</h2>
+                <div class="summary-line"><span>Subtotal</span><strong id="cart-subtotal">$0.00</strong></div>
+                <div class="summary-line"><span>Shipping</span><span class="shipping-note">Calculated at checkout</span></div>
+                <div class="summary-line summary-total"><span>Total</span><strong id="cart-total">$0.00</strong></div>
+                <p class="summary-caption">Taxes and any applicable shipping are included in this demo.</p>
+                <button class="button button-dark checkout-button" type="button" id="checkout-button">Continue to checkout <span aria-hidden="true">→</span></button>
+                <p class="checkout-note">A smooth, secure checkout experience.</p>
+            </aside>
+        </div>
+    </main>
+    <footer class="site-footer"><a class="brand" href="index.html"><span class="brand-mark">f.</span> fieldwork</a><p>Thoughtful finds for everyday life.</p><span>© 2025 Fieldwork Supply</span></footer>
+    <dialog class="checkout-dialog" id="checkout-dialog" aria-labelledby="checkout-title">
+        <button class="dialog-close" type="button" data-close-checkout aria-label="Close order confirmation">×</button>
+        <div id="checkout-content"></div>
+    </dialog>
+    <div class="toast" data-notice role="status" aria-live="polite"></div>
+</body>
+</html>
